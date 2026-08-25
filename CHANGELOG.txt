@@ -1,0 +1,18 @@
+PXN-2113 PRO DCS BRIDGE - CHANGELOG
+===================================
+
+1.0 Experimental RC
+-------------------
+
+- G positivo graduado entre 4 e 9 G.
+- Pista, decolagem, pouso e impactos por variacoes rapidas de Ny.
+- Canhao confirmado pela reducao real de Cannon.shells.
+- Master Volume configuravel entre 0 e 100%.
+- Watchdog e parada automatica sem telemetria.
+- Compatibilidade testada com o aplicativo oficial da PXN aberto.
+- Diagnostico de telemetria indisponivel ou bloqueada pelo servidor.
+- Temporizador reiniciado ao trocar de missao.
+- Instalador protegido e atualizavel sem duplicar o hook.
+- Desinstalador que preserva as outras integracoes do Export.lua.
+- Leitura fisica do gatilho, RPM e estol removidos da versao publica.
+- Licenca MIT; autoria de Matheus Souza Pinheiro.
